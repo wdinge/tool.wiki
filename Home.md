@@ -3,17 +3,13 @@ Welcome to the tool wiki!
 
 
 
-1. …or create a new repository on the command line
+…or create a new repository on the command line
 echo "# tool" >> README.md
 
 git init
-
 git add README.md
-
 git commit -m "first commit"
-
 git remote add origin https://github.com/wdinge/tool.git
-
 git push -u origin master
 
 
