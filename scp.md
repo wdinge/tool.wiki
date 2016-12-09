@@ -1,1 +1,1 @@
-scp file wdinge@
+scp file usrname@1.1.1.1:/tmp/a.txt
