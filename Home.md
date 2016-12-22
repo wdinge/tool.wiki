@@ -27,3 +27,7 @@ git push -u origin master
 …or import code from another repository
 
 You can initialize this repository with code from a Subversion, Mercurial, or TFS projec
+
+
+1. git clone https://github.com/wdinge/tool.git  clonedir
+2. cd clonedir
