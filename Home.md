@@ -31,3 +31,10 @@ You can initialize this repository with code from a Subversion, Mercurial, or TF
 
 1. git clone https://github.com/wdinge/tool.git  clonedir
 2. cd clonedir
+
+
+------
+* Weis-MBP:.ssh weiding$ git credential-osxkeychain get
+
+* password=3edcfdsa
+* username=wdinge
