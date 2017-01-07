@@ -33,7 +33,13 @@ You can initialize this repository with code from a Subversion, Mercurial, or TF
 2. cd clonedir
 
 
-------
+---------
+cached git username
+
+
+* git credential-osxkeychain
+* usage: git credential-osxkeychain <get|store|erase>
+
 * Weis-MBP:.ssh weiding$ git credential-osxkeychain get
 
 * password=3edcfdsa
